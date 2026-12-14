@@ -1,0 +1,31 @@
+# Frontend / Node
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+
+# Backend / Python / ML
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.parquet
+*.pt
+*.pth
+*.gguf
+*.bin
+backend/data/raw/
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
+.vscode/
+.idea/
